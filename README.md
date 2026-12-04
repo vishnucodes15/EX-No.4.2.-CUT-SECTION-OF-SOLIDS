@@ -1,4 +1,3 @@
-<img width="650" height="483" alt="Screenshot 2026-12-03 212009" src="https://github.com/user-attachments/assets/cfa85533-56a4-4c28-8a37-122badb7c499" /># EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE: 04/12/2026
 ## AIM: 
 To create the solid model from given drawing and section the solid model
