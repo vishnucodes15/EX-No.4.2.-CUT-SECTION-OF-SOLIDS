@@ -1,8 +1,9 @@
-# EX No.4.2. CUT SECTION OF SOLIDS
+<img width="650" height="483" alt="Screenshot 2026-12-03 212009" src="https://github.com/user-attachments/assets/cfa85533-56a4-4c28-8a37-122badb7c499" /># EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
+![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
@@ -11,40 +12,33 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Fusion 360, start a new sketch on the front plane, and draw a line of 1.501 mm.
+<img width="650" height="483" alt="Screenshot 2026-12-03 212009" src="https://github.com/user-attachments/assets/94c42af4-3ff3-4acd-9050-77256bfa3f03" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Draw two circles at the top of the line with 2.113 mm and 0.148 mm thickness.
+<img width="752" height="616" alt="Screenshot 2026-12-04 082912" src="https://github.com/user-attachments/assets/5e7badb1-c5c5-4de3-9501-ba5befa8f9aa" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Draw a horizontal line of 1.366 mm.
+<img width="710" height="595" alt="Screenshot 2026-12-04 082952" src="https://github.com/user-attachments/assets/2afbd738-e8a0-4c2b-bc8d-cc7e2414db58" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Draw the base using lines of 0.123 mm and 0.148 mm to connect the circle and base.
+<img width="890" height="628" alt="Screenshot 2026-12-04 083117" src="https://github.com/user-attachments/assets/184665f3-2dd4-458d-b661-d5c5c4dcb1e7" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Trim the unnecessary lines.
+<img width="740" height="717" alt="Screenshot 2026-12-04 083210" src="https://github.com/user-attachments/assets/570da0ea-8e41-4eae-978d-5f59bd13a743" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+6. Finish the sketch and use the Revolve tool around the vertical axis to 360 degrees.
+<img width="640" height="763" alt="Screenshot 2026-12-04 083332" src="https://github.com/user-attachments/assets/ac53dcf0-4984-4311-b07e-8e276a8c49ac" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+7. The model is completed, save the file
 
 ## OUTPUT:
+<img width="680" height="781" alt="Screenshot 2026-12-04 083944" src="https://github.com/user-attachments/assets/eb00f44b-2be2-4379-a363-c3bf4cfaa14c" />
 
 
 ## RESULT:
+<img width="1048" height="741" alt="Screenshot 2026-12-03 211029" src="https://github.com/user-attachments/assets/790552ca-b451-4b42-877e-734881f804e8" />
+
 Thus, the cut section for solid model is created.
 
 
