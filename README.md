@@ -1,9 +1,9 @@
 <img width="650" height="483" alt="Screenshot 2026-12-03 212009" src="https://github.com/user-attachments/assets/cfa85533-56a4-4c28-8a37-122badb7c499" /># EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
-
+## DATE: 04/12/2026
 ## AIM: 
 To create the solid model from given drawing and section the solid model
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="887" height="645" alt="image" src="https://github.com/user-attachments/assets/752aabe8-87ee-46d9-bf81-2053259d8814" />
+
 
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
