@@ -8,7 +8,7 @@ To create the solid model from given drawing and section the solid model
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
 ## PROCEDURE:
 1. Open Fusion 360, start a new sketch on the front plane, and draw a line of 1.501 mm.
